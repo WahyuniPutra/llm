@@ -1,0 +1,156 @@
+[
+  {
+    "category": "Question Formulation",
+    "code": "QF1",
+    "description": "Pertanyaan kabur (unclear/ambiguous)",
+    "wrongExample": "Bagaimana menurut Anda sistemnya, oke atau tidak?",
+    "correctExample": "Apa tantangan utama Anda saat menggunakan sistem akademik online?"
+  },
+  {
+    "category": "Question Formulation",
+    "code": "QF2",
+    "description": "Pertanyaan terlalu teknis",
+    "wrongExample": "Apakah API endpoint JSON untuk query nilai mahasiswa sudah menggunakan pagination?",
+    "correctExample": "Bagaimana pengalaman Anda saat mengakses data nilai di portal akademik?"
+  },
+  {
+    "category": "Question Formulation",
+    "code": "QF3",
+    "description": "Pertanyaan tidak relevan dengan konteks",
+    "wrongExample": "Apa pendapat Anda tentang tren AI generatif di tahun 2025?",
+    "correctExample": "Apakah Anda pernah kesulitan login ke portal akademik?"
+  },
+  {
+    "category": "Question Formulation",
+    "code": "QF4",
+    "description": "Pertanyaan ganda dalam satu kalimat (double-barrelled)",
+    "wrongExample": "Apakah sistem mudah digunakan dan tampilannya menarik?",
+    "correctExample": "Apakah sistem mudah digunakan?"
+  },
+  {
+    "category": "Question Formulation",
+    "code": "QF5",
+    "description": "Pertanyaan terlalu panjang/rumit",
+    "wrongExample": "Bisakah Anda jelaskan secara rinci bagaimana proses Anda mulai dari membuka portal, login, mencari menu, memilih mata kuliah, lalu mengunduh jadwal kuliah, dan seberapa sering hal itu gagal?",
+    "correctExample": "Bagaimana cara Anda biasanya mencari jadwal kuliah di sistem?"
+  },
+  {
+    "category": "Question Formulation",
+    "code": "QF6",
+    "description": "Pertanyaan memimpin jawaban (leading question)",
+    "wrongExample": "Menurut Anda sistem ini sudah sangat cepat, bukan?",
+    "correctExample": "Bagaimana pendapat Anda tentang kecepatan sistem?"
+  },
+  {
+    "category": "Question Formulation",
+    "code": "QF7",
+    "description": "Pertanyaan meminta solusi langsung (solution-oriented)",
+    "wrongExample": "Fitur registrasi sebaiknya pakai QR code kan?",
+    "correctExample": "Apa kendala yang Anda alami saat mengakses fitur registrasi?"
+  },
+  {
+    "category": "Question Formulation",
+    "code": "QF8",
+    "description": "Pertanyaan terlalu umum (tidak fokus)",
+    "wrongExample": "Bagaimana pendapat Anda tentang sistem ini?",
+    "correctExample": "Apakah Anda kesulitan mencari menu pembayaran UKT?"
+  },
+  {
+    "category": "Question Omission",
+    "code": "QO1",
+    "description": "Tidak menanyakan pengguna akhir / stakeholder penting",
+    "wrongExample": "Tidak bertanya ke mahasiswa, hanya ke staf IT",
+    "correctExample": "Sebagai mahasiswa, fitur apa yang paling sering Anda gunakan?"
+  },
+  {
+    "category": "Question Omission",
+    "code": "QO2",
+    "description": "Tidak menanyakan kebutuhan inti",
+    "wrongExample": "Hanya bertanya soal tampilan UI tanpa menggali kebutuhan inti",
+    "correctExample": "Apa kebutuhan utama Anda ketika mengakses portal?"
+  },
+  {
+    "category": "Question Omission",
+    "code": "QO3",
+    "description": "Tidak melakukan probing/follow-up",
+    "wrongExample": "Login sering gagal ya? (lalu pindah ke topik lain tanpa menggali)",
+    "correctExample": "Anda menyebutkan login sering gagal. Bisa ceritakan kapan terakhir kali terjadi?"
+  },
+  {
+    "category": "Question Omission",
+    "code": "QO4",
+    "description": "Tidak menanyakan sistem/proses yang ada",
+    "wrongExample": "Hanya bertanya soal sistem baru tanpa mengetahui proses lama",
+    "correctExample": "Sebelum sistem ini ada, bagaimana Anda biasanya mengurus KRS?"
+  },
+  {
+    "category": "Question Omission",
+    "code": "QO5",
+    "description": "Tidak menanyakan prioritas kebutuhan",
+    "wrongExample": "Menanyakan banyak kebutuhan tapi tidak menggali prioritasnya",
+    "correctExample": "Dari semua fitur, mana yang paling penting menurut Anda?"
+  },
+  {
+    "category": "Order of Questions",
+    "code": "OQ1",
+    "description": "Pertanyaan tidak terstruktur",
+    "wrongExample": "Langsung loncat-loncat topik (login → desain UI → keamanan → jadwal kuliah)",
+    "correctExample": "Pertanyaan dimulai dari umum → spesifik → evaluasi"
+  },
+  {
+    "category": "Order of Questions",
+    "code": "OQ2",
+    "description": "Tidak ada pembukaan wawancara",
+    "wrongExample": "Bagaimana registrasi Anda kemarin? Langsung saja jawab.",
+    "correctExample": "Terima kasih sudah meluangkan waktu. Saya ingin bertanya tentang pengalaman Anda menggunakan sistem akademik."
+  },
+  {
+    "category": "Order of Questions",
+    "code": "OQ3",
+    "description": "Tidak ada transisi antar pertanyaan",
+    "wrongExample": "Oke. Bagaimana soal tampilan? Sistem lama bagaimana? Pernah crash?",
+    "correctExample": "Kita sudah membahas login, sekarang saya ingin tanya soal fitur KRS."
+  },
+  {
+    "category": "Order of Questions",
+    "code": "OQ4",
+    "description": "Tidak ada ringkasan/penutup wawancara",
+    "wrongExample": "Mengakhiri wawancara dengan tiba-tiba: 'Oke cukup.'",
+    "correctExample": "Baik, jadi kendala utama Anda adalah login dan pencarian jadwal. Terima kasih atas waktunya."
+  },
+  {
+    "category": "Communication Skills",
+    "code": "CS1",
+    "description": "Bahasa membingungkan/ambiguitas",
+    "wrongExample": "Menurut Anda, fitur ini sesuai ekspektasi usability tidak?",
+    "correctExample": "Apakah fitur ini mudah digunakan menurut Anda?"
+  },
+  {
+    "category": "Communication Skills",
+    "code": "CS2",
+    "description": "Pertanyaan berulang-ulang",
+    "wrongExample": "Login sering gagal ya? Jadi login error? Maksudnya login tidak bisa masuk?",
+    "correctExample": "Menanyakan sekali lalu klarifikasi bila perlu"
+  },
+  {
+    "category": "Communication Skills",
+    "code": "CS3",
+    "description": "Menggunakan jargon tanpa penjelasan",
+    "wrongExample": "Apakah cron job di server MySQL sering time out?",
+    "correctExample": "Apakah Anda pernah mengalami error saat sinkronisasi data?"
+  },
+  {
+    "category": "Communication Skills",
+    "code": "CS4",
+    "description": "Nada interogatif (terlalu menekan)",
+    "wrongExample": "Kenapa Anda tidak bisa menggunakan sistem dengan benar?",
+    "correctExample": "Apakah Anda pernah kesulitan menggunakan sistem ini?"
+  },
+  {
+    "category": "Communication Skills",
+    "code": "CS5",
+    "description": "Tidak mendengarkan jawaban dengan baik",
+    "wrongExample": "User bilang kesulitan login, pewawancara tetap tanya soal tampilan UI",
+    "correctExample": "Mendengarkan lalu menindaklanjuti jawaban"
+  }
+]
